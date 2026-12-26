@@ -16,8 +16,8 @@ Computer Vision · Embedded Systems · Developer Tools
 <p align="center">
   <a href="https://github.com/Qiongkura/codeyear">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./codeyear-2026-card-v63-dark.svg">
-      <img src="./codeyear-2026-card-v63.svg" width="520" alt="CodeYear 2026">
+      <source media="(prefers-color-scheme: dark)" srcset="./codeyear-2026-card-v64-dark.svg">
+      <img src="./codeyear-2026-card-v64.svg" width="520" alt="CodeYear 2026">
     </picture>
   </a>
 </p>
